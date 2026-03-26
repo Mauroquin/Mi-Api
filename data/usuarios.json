@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Mauricio Quintero",
+    "email": "ana@empresa.com",
+    "rol": "admin",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "María López",
+    "email": "maria@empresa.com",
+    "rol": "viewer",
+    "activo": false
+  },
+  {
+    "id": 4,
+    "nombre": "Juan Perez",
+    "email": "juan@gmail.com",
+    "rol": "admin",
+    "activo": true
+  }
+]
